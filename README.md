@@ -1,0 +1,2 @@
+# eventmeet
+EventMeet is a platform that allows users to discover, create, and join in-person or virtual events. It includes authentication, roles, advanced filters, geolocation, a capacity system, and comments.
